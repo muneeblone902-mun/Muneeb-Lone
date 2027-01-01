@@ -1,0 +1,343 @@
+{
+  "version": "1.0.0",
+  "lastUpdated": "2027-01-01",
+  "settings": {
+    "title": "JKSSB CLASS IV MTS 2027⌛❣️",
+    "tagline": "Your free, auto-updating preparation hub for JKSSB Class-IV / MTS & JKP Constable exams — featuring PYQ compendiums, visual Hinglish study guides, daily quizzes, and full-length mock tests.",
+    "telegramUrl": "https://t.me/jkssbclassivmts2027",
+    "examDate": "2027-06-15",
+    "passcode": "Muneeb8962@17092003",
+    "remoteSyncUrl": "https://muneeblone902-mun.github.io/Muneeb-Lone/data.json",
+    "syncIntervalSec": 300
+  },
+  "updates": [
+    {
+      "id": "upd-1",
+      "title": "Welcome to JKSSB CLASS IV MTS 2027⌛❣️ Official Study Hub",
+      "category": "Notice",
+      "date": "2027-01-01",
+      "description": "All watermarked MUNEEB PDFs, PYQ banks, mock tests, and daily quizzes are now organized in one portal. Bookmark this page or download the offline HTML version.",
+      "link": "https://t.me/jkssbclassivmts2027",
+      "pinned": true
+    },
+    {
+      "id": "upd-2",
+      "title": "Modern History of India (1857–1947) Visual Guide Uploaded",
+      "category": "PDF Upload",
+      "date": "2026-12-28",
+      "description": "113-page Ghibli-style symbolic visual study guide with Hinglish memory tricks and 220+ solved MCQs is available on the Telegram group.",
+      "link": "https://t.me/jkssbclassivmts2027",
+      "pinned": true
+    },
+    {
+      "id": "upd-3",
+      "title": "Full-Length Mock Test No. 3 (Moderate to Difficult) Live",
+      "category": "Mock Test",
+      "date": "2026-12-26",
+      "description": "100 fresh non-MTS questions from JKSSB FAA, Junior Assistant, JKPSI, JKP & VLW exams following the exact 20/20/20/40 pattern with +1 / −0.25 marking.",
+      "link": "https://t.me/jkssbclassivmts2027",
+      "pinned": false
+    },
+    {
+      "id": "upd-4",
+      "title": "Daily Vocabulary & Grammar Revision Schedule",
+      "category": "Strategy",
+      "date": "2026-12-22",
+      "description": "Revise 25 words daily from the 342-entry Synonyms & Antonyms PDF and Rani Ma'am's A–Z Vocabulary Marathon notes for guaranteed English marks.",
+      "link": "https://t.me/jkssbclassivmts2027",
+      "pinned": false
+    }
+  ],
+  "notes": [
+    {
+      "id": "note-1",
+      "title": "English Prepositions Visual Master Book",
+      "subject": "English",
+      "meta": "106 Pages • 216 Illustrations • 180 MCQs",
+      "description": "Comic-style illustrated guide with 30 verified JKSSB PYQs, Hinglish tricks, and 180 practice MCQs.",
+      "link": "https://t.me/jkssbclassivmts2027"
+    },
+    {
+      "id": "note-2",
+      "title": "Modern History of India (1857–1947)",
+      "subject": "Modern History",
+      "meta": "113 Pages • 220+ Solved MCQs",
+      "description": "Complete Ghibli-style symbolic visual guide with rapid-recall Hinglish mnemonics and full answer keys.",
+      "link": "https://t.me/jkssbclassivmts2027"
+    },
+    {
+      "id": "note-3",
+      "title": "Synonyms & Antonyms Editable PDF",
+      "subject": "English",
+      "meta": "342 Entries • Editable Text",
+      "description": "Clean, selectable-text vocabulary book (pages 138–156) with third-party branding removed and MUNEEB watermark.",
+      "link": "https://t.me/jkssbclassivmts2027"
+    },
+    {
+      "id": "note-4",
+      "title": "Geography of Jammu & Kashmir PYQ Bank",
+      "subject": "J&K GK",
+      "meta": "60 PYQs • Detailed Keys",
+      "description": "Covers rivers, lakes, passes, mountains, and soil types of J&K with memory tricks and option-by-option explanations.",
+      "link": "https://t.me/jkssbclassivmts2027"
+    },
+    {
+      "id": "note-5",
+      "title": "Mathematics Probability PYQ Compendium",
+      "subject": "Mathematics",
+      "meta": "60 PYQs • Tricks + Traditional",
+      "description": "Traditional methods paired with Aditya Ranjan Sir style shortcut tricks for fast exam solving.",
+      "link": "https://t.me/jkssbclassivmts2027"
+    },
+    {
+      "id": "note-6",
+      "title": "Reasoning Venn Diagrams Solved Bank",
+      "subject": "Reasoning",
+      "meta": "55 PYQs • Step-by-Step",
+      "description": "Pattern-wise Venn diagram PYQs solved using Piyush Varshney Sir & Vikramjeet Sir methods.",
+      "link": "https://t.me/jkssbclassivmts2027"
+    },
+    {
+      "id": "note-7",
+      "title": "A–Z Vocabulary Marathon Analysis",
+      "subject": "English",
+      "meta": "14 Pages • Hindi Meanings & Traps",
+      "description": "Lecture analysis with Hindi meanings, synonyms, antonyms, grammar traps, and quick mnemonics.",
+      "link": "https://t.me/jkssbclassivmts2027"
+    },
+    {
+      "id": "note-8",
+      "title": "English Prepositions 70 PYQ Set",
+      "subject": "English",
+      "meta": "70 PYQs • Antonyms Included",
+      "description": "Exam-repeated preposition PYQs from 2019–2026 JKSSB papers with deep A–D explanations.",
+      "link": "https://t.me/jkssbclassivmts2027"
+    }
+  ],
+  "mocks": [
+    {
+      "id": "mock-1",
+      "title": "JKSSB MTS / Class-IV Mock Test No. 3",
+      "type": "Full-Length Mock",
+      "level": "Moderate to Difficult",
+      "questions": 100,
+      "description": "Fresh non-MTS questions from FAA, Junior Assistant, JKPSI, JKP & VLW exams. Interactive HTML with +1 / −0.25 scoring.",
+      "link": "https://t.me/jkssbclassivmts2027"
+    },
+    {
+      "id": "mock-2",
+      "title": "JKSSB MTS / Class-IV Mock Test No. 2",
+      "type": "Full-Length Mock",
+      "level": "Moderate",
+      "questions": 100,
+      "description": "Balanced 20 Math / 20 Reasoning / 20 English / 40 GA & Science mock with countdown timer and CSV scoreboard.",
+      "link": "https://t.me/jkssbclassivmts2027"
+    },
+    {
+      "id": "mock-3",
+      "title": "English Articles Topic-Wise Test",
+      "type": "Topic-Wise",
+      "level": "Easy to Moderate",
+      "questions": 32,
+      "description": "Focused drill on A, An, The and zero-article rules with full explanations after submission.",
+      "link": "https://t.me/jkssbclassivmts2027"
+    },
+    {
+      "id": "mock-4",
+      "title": "Percentage Mastery Topic-Wise Test",
+      "type": "Topic-Wise",
+      "level": "Moderate",
+      "questions": 65,
+      "description": "High-frequency percentage, fraction-conversion, and successive-change MCQs modeled on JKSSB papers.",
+      "link": "https://t.me/jkssbclassivmts2027"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q-1",
+      "subject": "J&K Special Reference",
+      "question": "Which river is known as the 'Vetasta' in ancient Sanskrit texts?",
+      "options": [
+        "Chenab",
+        "Jhelum",
+        "Ravi",
+        "Indus"
+      ],
+      "answer": 1,
+      "explanation": "The Jhelum river was called Vitasta/Vetasta in ancient Sanskrit literature and Hydaspes by the Greeks."
+    },
+    {
+      "id": "q-2",
+      "subject": "J&K Special Reference",
+      "question": "Wular Lake, one of the largest freshwater lakes in Asia, is located in which district of Jammu & Kashmir?",
+      "options": [
+        "Pulwama",
+        "Bandipora",
+        "Anantnag",
+        "Baramulla"
+      ],
+      "answer": 1,
+      "explanation": "Wular Lake lies in Bandipora district and is fed by the Jhelum river."
+    },
+    {
+      "id": "q-3",
+      "subject": "Mathematics",
+      "question": "If the price of sugar increases by 25%, by what percentage must consumption be reduced so expenditure remains unchanged?",
+      "options": [
+        "25%",
+        "20%",
+        "15%",
+        "16.67%"
+      ],
+      "answer": 1,
+      "explanation": "Shortcut: Reduction % = [R / (100 + R)] × 100 = (25 / 125) × 100 = 20%."
+    },
+    {
+      "id": "q-4",
+      "subject": "Mathematics",
+      "question": "What is the average of the first five prime numbers?",
+      "options": [
+        "5.2",
+        "5.6",
+        "5.8",
+        "6.0"
+      ],
+      "answer": 1,
+      "explanation": "First five prime numbers are 2, 3, 5, 7, 11. Sum = 28. Average = 28 / 5 = 5.6."
+    },
+    {
+      "id": "q-5",
+      "subject": "Reasoning",
+      "question": "Find the next number in the series: 3, 8, 15, 24, 35, ?",
+      "options": [
+        "46",
+        "48",
+        "49",
+        "50"
+      ],
+      "answer": 1,
+      "explanation": "Differences increase by +2 each step: +5, +7, +9, +11, so next is +13 → 35 + 13 = 48."
+    },
+    {
+      "id": "q-6",
+      "subject": "Reasoning",
+      "question": "If CAT is coded as 24 and DOG is coded as 26, how is BAT coded?",
+      "options": [
+        "21",
+        "22",
+        "23",
+        "24"
+      ],
+      "answer": 2,
+      "explanation": "Sum of alphabet positions: B(2) + A(1) + T(20) = 23."
+    },
+    {
+      "id": "q-7",
+      "subject": "English",
+      "question": "Choose the correct preposition: He is fond ___ playing cricket.",
+      "options": [
+        "with",
+        "of",
+        "for",
+        "at"
+      ],
+      "answer": 1,
+      "explanation": "Fixed preposition: 'fond of' is always used to express liking."
+    },
+    {
+      "id": "q-8",
+      "subject": "English",
+      "question": "Select the antonym of 'ABUNDANT':",
+      "options": [
+        "Plentiful",
+        "Scarce",
+        "Ample",
+        "Rich"
+      ],
+      "answer": 1,
+      "explanation": "'Abundant' means existing in large quantities; its direct antonym is 'Scarce'."
+    },
+    {
+      "id": "q-9",
+      "subject": "General Awareness & Science",
+      "question": "Which vitamin is commonly known as Ascorbic Acid?",
+      "options": [
+        "Vitamin A",
+        "Vitamin B12",
+        "Vitamin C",
+        "Vitamin D"
+      ],
+      "answer": 2,
+      "explanation": "Vitamin C is chemically known as Ascorbic Acid; its deficiency causes scurvy."
+    },
+    {
+      "id": "q-10",
+      "subject": "General Awareness & Science",
+      "question": "The Revolt of 1857 in Kanpur was led by:",
+      "options": [
+        "Begum Hazrat Mahal",
+        "Nana Saheb",
+        "Kunwar Singh",
+        "Rani Lakshmibai"
+      ],
+      "answer": 1,
+      "explanation": "Nana Saheb led the revolt in Kanpur, assisted by Tatya Tope."
+    }
+  ],
+  "syllabus": [
+    {
+      "section": "Basic Mathematics (20 Marks)",
+      "color": "teal",
+      "topics": [
+        "Percentage",
+        "Average",
+        "Time, Work & Distance",
+        "Ratio & Proportion",
+        "Problem on Ages",
+        "Probability",
+        "LCM & HCF",
+        "Mensuration (2D & 3D)"
+      ]
+    },
+    {
+      "section": "Basic Reasoning (20 Marks)",
+      "color": "indigo",
+      "topics": [
+        "Analogies & Relationships",
+        "Number & Alphabet Series",
+        "Coding & Decoding",
+        "Venn Diagrams",
+        "Blood Relations",
+        "Direction Sense",
+        "Figure Series & Visual Memory"
+      ]
+    },
+    {
+      "section": "Basic English (20 Marks)",
+      "color": "amber",
+      "topics": [
+        "Articles (A, An, The)",
+        "Prepositions",
+        "Synonyms & Antonyms",
+        "Rearranging of Jumbled Sentences",
+        "Comprehension",
+        "Narration & Active/Passive",
+        "Spellings & Punctuation"
+      ]
+    },
+    {
+      "section": "General Awareness & Science (40 Marks)",
+      "color": "emerald",
+      "topics": [
+        "Modern History of India (1857–1947)",
+        "Indian Geography & Rivers",
+        "Indian Polity & Constitution",
+        "General Science (Physics, Chemistry, Biology)",
+        "Current Events (National & International)",
+        "J&K Geography, Rivers & Lakes",
+        "J&K History, Culture & Heritage",
+        "J&K Reorganization Act 2019"
+      ]
+    }
+  ]
+}
